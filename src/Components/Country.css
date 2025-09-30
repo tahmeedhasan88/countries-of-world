@@ -1,0 +1,27 @@
+.per-card{
+    border: 2px solid gainsboro;
+    border-radius: 10px;
+    border-color: rgb(116, 60, 133);
+    padding: 20px;
+    width: 310px;
+    height: 300px;
+    background-color: rgb(61, 50, 75);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.name{
+    margin-bottom: 0px;
+}
+.area{
+    margin-bottom: 0px;
+    margin-top: 5px;
+}
+.population{
+    margin-top: 5px;
+}
+
+@media screen {
+    
+}
